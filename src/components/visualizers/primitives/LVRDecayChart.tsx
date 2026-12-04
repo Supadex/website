@@ -61,8 +61,8 @@ export const LVRDecayChart: React.FC<LVRDecayChartProps> = ({
       // Colors
       const gridColor = isDark ? 'rgba(255, 255, 255, 0.06)' : 'rgba(0, 0, 0, 0.06)';
       const textColor = isDark ? 'rgba(255, 255, 255, 0.45)' : 'rgba(0, 0, 0, 0.45)';
-      const accentGreen = isDark ? '***REMOVED***22c55e' : '***REMOVED***16a34a';
-      const accentRed = isDark ? '***REMOVED***f87171' : '***REMOVED***dc2626';
+      const accentGreen = isDark ? '#22c55e' : '#16a34a';
+      const accentRed = isDark ? '#f87171' : '#dc2626';
       const baseFeeColor = isDark ? 'rgba(255, 255, 255, 0.25)' : 'rgba(0, 0, 0, 0.25)';
 
       // 1. Draw Grid Lines & Y-Axis labels
@@ -190,7 +190,7 @@ export const LVRDecayChart: React.FC<LVRDecayChartProps> = ({
       ctx.arc(curX, curY, 4, 0, Math.PI * 2);
       ctx.fillStyle = accentGreen;
       ctx.fill();
-      ctx.strokeStyle = isDark ? '***REMOVED***08090B' : '***REMOVED***ffffff';
+      ctx.strokeStyle = isDark ? '#08090B' : '#ffffff';
       ctx.lineWidth = 1.5;
       ctx.stroke();
 
@@ -225,7 +225,7 @@ export const LVRDecayChart: React.FC<LVRDecayChartProps> = ({
       {/* Chart Top Bar Legend */}
       <div className="absolute top-2.5 right-3 flex items-center gap-3 text-[10px] font-mono z-10 pointer-events-none">
         <div className="flex items-center gap-1.5">
-          <span className="w-2.5 h-0.5 rounded-full bg-[***REMOVED***16a34a] dark:bg-[***REMOVED***22c55e]" />
+          <span className="w-2.5 h-0.5 rounded-full bg-[#16a34a] dark:bg-[#22c55e]" />
           <span className="text-secondary-theme">δ(t) Dynamic Fee</span>
         </div>
         <div className="flex items-center gap-1.5">

@@ -63,7 +63,7 @@ export const DynamicSpreadDial: React.FC<DynamicSpreadDialProps> = ({
           <path
             d={`M 12 ${size / 2} A ${radius} ${radius} 0 0 1 ${size - 12} ${size / 2}`}
             fill="none"
-            stroke={isDark ? '***REMOVED***22c55e' : '***REMOVED***16a34a'}
+            stroke={isDark ? '#22c55e' : '#16a34a'}
             strokeWidth="8"
             strokeDasharray={circumference}
             strokeDashoffset={strokeDashoffset}

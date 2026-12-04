@@ -303,7 +303,7 @@ export const DeveloperPlayground: React.FC = () => {
             {activeSnippet.description}
           </p>
 
-          <div className="p-4 rounded-xl bg-[***REMOVED***08090b] text-[***REMOVED***e2e8f0] font-mono text-xs overflow-x-auto border border-white/10 shadow-inner max-h-[480px]">
+          <div className="p-4 rounded-xl bg-[#08090b] text-[#e2e8f0] font-mono text-xs overflow-x-auto border border-white/10 shadow-inner max-h-[480px]">
             <pre className="leading-relaxed">
               <code>{activeSnippet.code}</code>
             </pre>

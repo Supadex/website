@@ -135,7 +135,7 @@ ${HOOK_FLAGS.map((f) => `            ${f.id.toLowerCase().replace(/_([a-z])/g, (
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-hairline-theme">
         <div className="space-y-1">
           <div className="flex items-center gap-2">
-            <Binary className="w-4 h-4 text-[***REMOVED***16a34a] dark:text-[***REMOVED***22c55e]" />
+            <Binary className="w-4 h-4 text-[#16a34a] dark:text-[#22c55e]" />
             <h3 className="font-semibold text-primary-theme text-sm tracking-tight">
               Interactive Hook Bitmask Permission Generator
             </h3>
@@ -159,7 +159,7 @@ ${HOOK_FLAGS.map((f) => `            ${f.id.toLowerCase().replace(/_([a-z])/g, (
               onClick={() => toggleFlag(flag.id)}
               className={`p-3 rounded-lg border text-left transition-all apple-spring-press cursor-pointer flex items-start justify-between gap-3 ${
                 isSelected
-                  ? 'bg-subtle-theme border-[***REMOVED***16a34a] dark:border-[***REMOVED***22c55e]'
+                  ? 'bg-subtle-theme border-[#16a34a] dark:border-[#22c55e]'
                   : 'bg-surface-theme border-hairline-theme hover:border-border-theme opacity-80 hover:opacity-100'
               }`}
             >
@@ -167,7 +167,7 @@ ${HOOK_FLAGS.map((f) => `            ${f.id.toLowerCase().replace(/_([a-z])/g, (
                 <div className="flex items-center gap-2">
                   <span className={`w-3.5 h-3.5 rounded flex items-center justify-center border text-[9px] ${
                     isSelected
-                      ? 'bg-[***REMOVED***16a34a] dark:bg-[***REMOVED***22c55e] text-white border-transparent'
+                      ? 'bg-[#16a34a] dark:bg-[#22c55e] text-white border-transparent'
                       : 'border-hairline-theme bg-surface-theme'
                   }`}>
                     {isSelected && <Check className="w-2.5 h-2.5" />}
@@ -227,7 +227,7 @@ ${HOOK_FLAGS.map((f) => `            ${f.id.toLowerCase().replace(/_([a-z])/g, (
         </div>
 
         {/* Yul Assembly Verification Snippet */}
-        <div className="p-3 rounded-lg bg-[***REMOVED***08090b] text-[***REMOVED***e2e8f0] font-mono text-xs border border-white/10 overflow-x-auto space-y-1 shadow-inner">
+        <div className="p-3 rounded-lg bg-[#08090b] text-[#e2e8f0] font-mono text-xs border border-white/10 overflow-x-auto space-y-1 shadow-inner">
           <div className="text-tertiary-theme text-[10px]">// SupaDex Inline Yul Bitmask Permission Check (~8 gas)</div>
           <code>
             <span className="text-purple-400">assembly</span> {'{'}

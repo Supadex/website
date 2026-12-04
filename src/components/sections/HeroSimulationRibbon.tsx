@@ -135,7 +135,7 @@ export const HeroSimulationRibbon: React.FC<HeroSimulationRibbonProps> = ({ clas
     // Solid center dot
     ctx.beginPath();
     ctx.arc(activePx, activePy, 4, 0, Math.PI * 2);
-    ctx.fillStyle = isDark ? '***REMOVED***ffffff' : '***REMOVED***0f172a';
+    ctx.fillStyle = isDark ? '#ffffff' : '#0f172a';
     ctx.fill();
     ctx.strokeStyle = `${primaryColor}0.9)`;
     ctx.lineWidth = 2;
@@ -143,7 +143,7 @@ export const HeroSimulationRibbon: React.FC<HeroSimulationRibbonProps> = ({ clas
 
     // Invariant Tag label
     ctx.font = '10px "SF Mono", "JetBrains Mono", monospace';
-    ctx.fillStyle = isDark ? '***REMOVED***9ca3af' : '***REMOVED***475569';
+    ctx.fillStyle = isDark ? '#9ca3af' : '#475569';
     ctx.fillText(`k = xy (${(activeNormX * 100).toFixed(0)}%)`, activePx + 12, activePy - 8);
   };
 
@@ -159,7 +159,7 @@ export const HeroSimulationRibbon: React.FC<HeroSimulationRibbonProps> = ({ clas
       
       {/* Top Left Tag */}
       <div className="absolute top-3 left-4 flex items-center gap-2 pointer-events-none">
-        <span className="w-2 h-2 rounded-full bg-[***REMOVED***16a34a] dark:bg-[***REMOVED***22c55e] animate-pulse" />
+        <span className="w-2 h-2 rounded-full bg-[#16a34a] dark:bg-[#22c55e] animate-pulse" />
         <span className="text-[11px] font-mono text-secondary-theme uppercase tracking-wider font-semibold">
           Real-time Invariant Surface &bull; Dynamic Harmonic Simulation
         </span>

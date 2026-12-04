@@ -177,7 +177,7 @@ export const HookLifecycleVisualizer: React.FC = () => {
           <span className="text-[11px] font-semibold text-tertiary-theme uppercase tracking-wider font-mono">
             Solidity Hook Signature
           </span>
-          <div className="p-3 rounded-lg bg-[***REMOVED***08090b] text-[***REMOVED***e2e8f0] font-mono text-xs overflow-x-auto border border-white/10 shadow-inner">
+          <div className="p-3 rounded-lg bg-[#08090b] text-[#e2e8f0] font-mono text-xs overflow-x-auto border border-white/10 shadow-inner">
             <code className="text-emerald-400">{activeStage.soliditySignature}</code>
           </div>
         </div>

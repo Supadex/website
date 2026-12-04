@@ -424,16 +424,16 @@ export const ArchitectureDeepDive: React.FC<ArchitectureDeepDiveProps> = ({
         {/* Side-by-Side Solidity Code Diff Viewer */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-4">
           {/* Conventional AMM Code Block */}
-          <div className="rounded-xl border border-hairline-theme bg-[***REMOVED***0d1117] text-[***REMOVED***c9d1d9] overflow-hidden flex flex-col">
-            <div className="px-4 py-2.5 bg-[***REMOVED***161b22] border-b border-[***REMOVED***30363d] flex items-center justify-between text-xs font-mono">
-              <div className="flex items-center gap-2 text-[***REMOVED***8b949e]">
+          <div className="rounded-xl border border-hairline-theme bg-[#0d1117] text-[#c9d1d9] overflow-hidden flex flex-col">
+            <div className="px-4 py-2.5 bg-[#161b22] border-b border-[#30363d] flex items-center justify-between text-xs font-mono">
+              <div className="flex items-center gap-2 text-[#8b949e]">
                 <FileCode2 className="w-4 h-4 text-slate-400" />
                 <span>StandardPool.sol</span>
                 <span className="text-[10px] bg-slate-800 text-slate-400 px-1.5 py-0.2 rounded">Conventional</span>
               </div>
               <button
                 onClick={() => handleCopy(activeSnippet.code.conventionalCode, 'conventional')}
-                className="p-1 rounded text-[***REMOVED***8b949e] hover:text-white hover:bg-[***REMOVED***30363d] transition-colors flex items-center gap-1 text-[11px] cursor-pointer"
+                className="p-1 rounded text-[#8b949e] hover:text-white hover:bg-[#30363d] transition-colors flex items-center gap-1 text-[11px] cursor-pointer"
                 title="Copy code"
               >
                 {copiedState === 'conventional' ? (
@@ -455,8 +455,8 @@ export const ArchitectureDeepDive: React.FC<ArchitectureDeepDiveProps> = ({
           </div>
 
           {/* SupaDex Next-Gen Code Block */}
-          <div className="rounded-xl border border-emerald-500/20 bg-[***REMOVED***090e0c] text-[***REMOVED***d1fae5] overflow-hidden flex flex-col shadow-sm">
-            <div className="px-4 py-2.5 bg-[***REMOVED***0e1713] border-b border-emerald-500/20 flex items-center justify-between text-xs font-mono">
+          <div className="rounded-xl border border-emerald-500/20 bg-[#090e0c] text-[#d1fae5] overflow-hidden flex flex-col shadow-sm">
+            <div className="px-4 py-2.5 bg-[#0e1713] border-b border-emerald-500/20 flex items-center justify-between text-xs font-mono">
               <div className="flex items-center gap-2 text-emerald-400 font-medium">
                 <FileCode2 className="w-4 h-4 text-emerald-400" />
                 <span>{activeSnippet.contractFile.split('/').pop()}</span>

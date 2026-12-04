@@ -8,10 +8,10 @@ export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {
 export const Card = React.forwardRef<HTMLDivElement, CardProps>(
   ({ className, variant = 'surface', ...props }, ref) => {
     const variants = {
-      surface: 'bg-[***REMOVED***111317] dark:bg-[***REMOVED***111317] light:bg-white border border-white/[0.07] dark:border-white/[0.07] shadow-sm',
-      elevated: 'bg-[***REMOVED***181A20] dark:bg-[***REMOVED***181A20] light:bg-[***REMOVED***F1F3F5] border border-white/[0.1] dark:border-white/[0.1] shadow-md',
+      surface: 'bg-[#111317] dark:bg-[#111317] light:bg-white border border-white/[0.07] dark:border-white/[0.07] shadow-sm',
+      elevated: 'bg-[#181A20] dark:bg-[#181A20] light:bg-[#F1F3F5] border border-white/[0.1] dark:border-white/[0.1] shadow-md',
       glass: 'bg-white/[0.03] dark:bg-white/[0.03] backdrop-blur-xl border border-white/[0.08]',
-      interactive: 'bg-[***REMOVED***111317] dark:bg-[***REMOVED***111317] border border-white/[0.07] hover:border-white/20 transition-all duration-200 cursor-pointer',
+      interactive: 'bg-[#111317] dark:bg-[#111317] border border-white/[0.07] hover:border-white/20 transition-all duration-200 cursor-pointer',
     };
 
     return (

@@ -54,7 +54,7 @@ export const CoordinateGrid: React.FC<CoordinateGridProps> = ({
         </pattern>
       </defs>
 
-      <rect width="100%" height="100%" fill="url(***REMOVED***grid-dots)" />
+      <rect width="100%" height="100%" fill="url(#grid-dots)" />
 
       {/* Vertical Grid Lines */}
       {xGridLines.map((x, i) => (

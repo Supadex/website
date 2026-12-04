@@ -36,7 +36,7 @@ export const Slider: React.FC<SliderProps> = ({
       <div className="relative flex items-center h-6">
         {/* Track Background */}
         <div className="absolute w-full h-1.5 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden">
-          <div className="h-full bg-[***REMOVED***a3e635] dark:bg-[***REMOVED***a3e635] rounded-full transition-all duration-75" style={{ width: `${percentage}%` }} />
+          <div className="h-full bg-[#a3e635] dark:bg-[#a3e635] rounded-full transition-all duration-75" style={{ width: `${percentage}%` }} />
         </div>
         {/* HTML Input Range */}
         <input
@@ -52,7 +52,7 @@ export const Slider: React.FC<SliderProps> = ({
         />
         {/* Apple-style Handle */}
         <div
-          className="absolute w-4 h-4 bg-white rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.25)] border-2 border-[***REMOVED***a3e635] pointer-events-none transform -translate-x-1/2 transition-transform active:scale-110"
+          className="absolute w-4 h-4 bg-white rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.25)] border-2 border-[#a3e635] pointer-events-none transform -translate-x-1/2 transition-transform active:scale-110"
           style={{ left: `${percentage}%` }}
         />
       </div>

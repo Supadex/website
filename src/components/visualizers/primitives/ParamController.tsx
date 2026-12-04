@@ -45,7 +45,7 @@ export const ParamController: React.FC<ParamControllerProps> = ({
         <div className="absolute w-full h-1.5 bg-slate-200 dark:bg-zinc-800 rounded-full overflow-hidden">
           {/* Active Filled Track - High contrast emerald green */}
           <div
-            className="h-full bg-[***REMOVED***16a34a] dark:bg-[***REMOVED***22c55e] rounded-full transition-all duration-75"
+            className="h-full bg-[#16a34a] dark:bg-[#22c55e] rounded-full transition-all duration-75"
             style={{ width: `${percentage}%` }}
           />
         </div>
@@ -63,7 +63,7 @@ export const ParamController: React.FC<ParamControllerProps> = ({
 
         {/* Apple Handle / Thumb */}
         <div
-          className="absolute w-4 h-4 bg-white rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.25)] border-2 border-[***REMOVED***16a34a] dark:border-[***REMOVED***22c55e] pointer-events-none transform -translate-x-1/2 transition-transform active:scale-110"
+          className="absolute w-4 h-4 bg-white rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.25)] border-2 border-[#16a34a] dark:border-[#22c55e] pointer-events-none transform -translate-x-1/2 transition-transform active:scale-110"
           style={{ left: `${percentage}%` }}
         />
       </div>
