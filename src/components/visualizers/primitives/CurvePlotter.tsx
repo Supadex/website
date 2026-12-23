@@ -84,7 +84,7 @@ export const CurvePlotter: React.FC<CurvePlotterProps> = ({
       for (let i = 1; i < points.length; i++) {
         ctx.lineTo(getScreenX(points[i].x), getScreenY(points[i].y));
       }
-      ctx.strokeStyle = isDark ? '***REMOVED***22c55e' : '***REMOVED***16a34a';
+      ctx.strokeStyle = isDark ? '#22c55e' : '#16a34a';
       ctx.lineWidth = 2.5;
       ctx.stroke();
 
@@ -120,7 +120,7 @@ export const CurvePlotter: React.FC<CurvePlotterProps> = ({
       // Draw active point solid core
       ctx.beginPath();
       ctx.arc(activeScreenX, activeScreenY, 4.5, 0, Math.PI * 2);
-      ctx.fillStyle = isDark ? '***REMOVED***ffffff' : '***REMOVED***0f172a';
+      ctx.fillStyle = isDark ? '#ffffff' : '#0f172a';
       ctx.fill();
     },
     { animate: true }

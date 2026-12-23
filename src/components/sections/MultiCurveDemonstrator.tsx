@@ -127,7 +127,7 @@ export const MultiCurveDemonstrator: React.FC = () => {
             onClick={() => applyPreset('eth_usdc')}
             className={`px-3 py-1 rounded-lg text-xs font-medium border transition-all cursor-pointer ${
               activeCurve === 'clamm'
-                ? 'bg-elevated-theme border-[***REMOVED***16a34a] dark:border-[***REMOVED***22c55e] text-primary-theme'
+                ? 'bg-elevated-theme border-[#16a34a] dark:border-[#22c55e] text-primary-theme'
                 : 'border-hairline-theme text-secondary-theme hover:text-primary-theme hover:bg-subtle-theme'
             }`}
           >
@@ -149,7 +149,7 @@ export const MultiCurveDemonstrator: React.FC = () => {
             onClick={() => applyPreset('long_tail')}
             className={`px-3 py-1 rounded-lg text-xs font-medium border transition-all cursor-pointer ${
               activeCurve === 'binamm'
-                ? 'bg-elevated-theme border-[***REMOVED***7c3aed] dark:border-[***REMOVED***c084fc] text-primary-theme'
+                ? 'bg-elevated-theme border-[#7c3aed] dark:border-[#c084fc] text-primary-theme'
                 : 'border-hairline-theme text-secondary-theme hover:text-primary-theme hover:bg-subtle-theme'
             }`}
           >
@@ -188,7 +188,7 @@ export const MultiCurveDemonstrator: React.FC = () => {
           >
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-hairline-theme pb-3">
               <div className="flex items-center gap-2">
-                <ArrowRightLeft className="w-4 h-4 text-[***REMOVED***16a34a] dark:text-[***REMOVED***22c55e]" />
+                <ArrowRightLeft className="w-4 h-4 text-[#16a34a] dark:text-[#22c55e]" />
                 <h3 className="font-bold text-sm text-primary-theme">
                   Live Swap Impact & Slippage Sandbox
                 </h3>
@@ -215,7 +215,7 @@ export const MultiCurveDemonstrator: React.FC = () => {
                 step="1000"
                 value={simulatedSwapUsd}
                 onChange={(e) => setSimulatedSwapUsd(Number(e.target.value))}
-                className="w-full accent-[***REMOVED***16a34a] dark:accent-[***REMOVED***22c55e] cursor-pointer"
+                className="w-full accent-[#16a34a] dark:accent-[#22c55e] cursor-pointer"
               />
             </div>
 
@@ -231,7 +231,7 @@ export const MultiCurveDemonstrator: React.FC = () => {
 
               <div className="p-3 rounded-xl bg-base-theme border border-hairline-theme space-y-1">
                 <div className="text-secondary-theme">SupaDex Price Impact</div>
-                <div className="text-sm font-bold font-mono text-[***REMOVED***16a34a] dark:text-[***REMOVED***22c55e]">
+                <div className="text-sm font-bold font-mono text-[#16a34a] dark:text-[#22c55e]">
                   {swapSimulation.priceImpactPct.toFixed(4)}%
                 </div>
                 <div className="text-[10px] text-tertiary-theme">vs {swapSimulation.v2PriceImpactPct.toFixed(2)}% on V2</div>
@@ -239,7 +239,7 @@ export const MultiCurveDemonstrator: React.FC = () => {
 
               <div className="p-3 rounded-xl bg-base-theme border border-hairline-theme space-y-1">
                 <div className="text-secondary-theme">LP Slippage Savings</div>
-                <div className="text-sm font-bold font-mono text-[***REMOVED***16a34a] dark:text-[***REMOVED***22c55e]">
+                <div className="text-sm font-bold font-mono text-[#16a34a] dark:text-[#22c55e]">
                   +${formatNumber(swapSimulation.slippageSavings)}
                 </div>
                 <div className="text-[10px] text-tertiary-theme">Protected vs standard AMM</div>
@@ -247,7 +247,7 @@ export const MultiCurveDemonstrator: React.FC = () => {
 
               <div className="p-3 rounded-xl bg-base-theme border border-hairline-theme space-y-1">
                 <div className="text-secondary-theme">Gas Overhead</div>
-                <div className="text-sm font-bold font-mono text-[***REMOVED***7c3aed] dark:text-[***REMOVED***c084fc]">
+                <div className="text-sm font-bold font-mono text-[#7c3aed] dark:text-[#c084fc]">
                   ~{formatNumber(swapSimulation.gasUnits)} gas
                 </div>
                 <div className="text-[10px] text-tertiary-theme">Vault internal ledger</div>
@@ -269,7 +269,7 @@ export const MultiCurveDemonstrator: React.FC = () => {
           {/* Dynamic Curve Controls */}
           <Card className="p-5 space-y-4 border-hairline-theme bg-surface-theme shadow-xs">
             <h3 className="text-sm font-bold text-primary-theme flex items-center gap-2">
-              <Sliders className="w-4 h-4 text-[***REMOVED***16a34a] dark:text-[***REMOVED***22c55e]" />
+              <Sliders className="w-4 h-4 text-[#16a34a] dark:text-[#22c55e]" />
               Curve Parameters
             </h3>
 
